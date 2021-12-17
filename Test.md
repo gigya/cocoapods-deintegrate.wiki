@@ -1,0 +1,1 @@
+gigya/cocoapods-deintegrate
